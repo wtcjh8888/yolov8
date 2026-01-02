@@ -1,0 +1,20 @@
+# dataset path
+path: D:/ultralytics-bupi-main/dataset/bupi
+train: ./train/images
+val: ./val/images
+
+
+nc: 9
+# number of classes
+# Classes
+names:
+  0: Knot  #pedestrian
+  1: Foreign Fiber
+  2: Coarse Yarn
+  3: Spandex Break 
+  4: Warp Knot
+  5: Weft Shrinkage
+  6: Loose Warp
+  7: Sizing Stain
+  8: Hole
+
